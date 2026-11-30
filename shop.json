@@ -1,0 +1,22 @@
+{
+  "banners": [
+    { "title": "กดรับโค้ดส่วนลดสุดพิเศษ", "button": "คลิกเลย!", "color": "orange", "action": "coupons" },
+    { "title": "ลดพิเศษ 20% ส่งฟรีทุกออเดอร์", "button": "ช้อปเลย!", "color": "red", "action": "products" }
+  ],
+  "discountPercent": 20,
+  "shippingFee": 50,
+  "freeShippingOver": 50,
+  "coupons": [
+    { "code": "PP1010", "title": "แคมเปญ 10.10 ลด 30%", "type": "percent", "value": 30, "min": 300, "max": 500, "expires": "2026-10-12" },
+    { "code": "CARD20", "title": "ส่วนลดพิเศษสำหรับลูกค้าใหม่", "type": "amount", "value": 20, "min": 50, "expires": "2026-12-31" },
+    { "code": "FREESHIP", "title": "โค้ดส่งฟรี", "type": "freeship", "min": 300, "expires": "" }
+  ],
+  "bestSellers": ["PP00194", "PP00013", "PP00011", "PP00023", "PP00029", "PP00384", "PP00400", "PP00401"],
+  "newCount": 8,
+  "imageVersion": "2",
+   "payment": {
+     "promptpayId": "0105569166326",
+     "accountName": "บริษัท ปอนปอน แอนด์ โค จำกัด",
+     "bank": "", "accountNumber": "", "text": ""
+   }
+}

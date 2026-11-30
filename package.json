@@ -1,0 +1,14 @@
+{
+  "name": "ponpon-live-tracking-demo",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Demo relay for PonPon Shop live rider tracking",
+  "main": "live-server.js",
+  "scripts": {
+    "start": "node live-server.js",
+    "rider-auth": "node rider-auth-server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
